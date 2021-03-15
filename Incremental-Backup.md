@@ -16,3 +16,5 @@ what is marked as append only we only do the backup of the new data store in his
 
 The other, if we have new data, we COPY the current file in the DDay+0 folder (last backup time), and we produce a new one.
 We create the folder named DDay+1, that internally has symlink to all the file in completeBackup.
+
+completeBackup will again contain the up to date file version
