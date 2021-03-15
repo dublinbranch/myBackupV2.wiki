@@ -18,3 +18,4 @@ The other, if we have new data, we COPY the current file in the DDay+0 folder (l
 We create the folder named DDay+1, that internally has symlink to all the file in completeBackup.
 
 completeBackup will again contain the up to date file version
+DDay+0 will contain the link (in case of now new data), or the snapshot of the day (if present and we have new data)
